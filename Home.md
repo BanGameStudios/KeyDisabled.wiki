@@ -15,6 +15,8 @@ In it you will find this:
 ```
 Within the _disabledKeys_ list you will have to put the **IDs** of the **keys** that you want to disable, and if you want to check when certain keys are disabled you can activate the _consoleLogs_ option, which will allow you to see this in the client console.
 
+When saving the configuration file updates it in real time in the game without needing to restart.
+
 Example:
 ```
 {
