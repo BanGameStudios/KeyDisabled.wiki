@@ -28,4 +28,4 @@ Example:
 }
 ```
 
-If you want to know the IDs of the Minecraft keys, you can go [here](https://github.com/BanGameStudios/KeyDisabled/wiki)..
+If you want to know the IDs of the Minecraft keys, you can go [here](https://github.com/BanGameStudios/KeyDisabled/wiki/Keys-IDs).
