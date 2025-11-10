@@ -1,5 +1,5 @@
 # Minecraft Keys IDs!
-* **Not bound:** ey.keyboard.unknown  
+* **Not bound:** key.keyboard.unknown  
 * **Left Button:** key.mouse.left  
 * **Right Button:** key.mouse.right  
 * **Middle Button:** key.mouse.middle  
